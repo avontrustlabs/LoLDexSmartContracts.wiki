@@ -7,7 +7,7 @@ pragma solidity ^0.4.11;
 import "https://raw.githubusercontent.com/dapphub/ds-auth/f783169408c278f85e26d77ba7b45823ed9503dd/src/auth.sol";
 import "https://raw.githubusercontent.com/dapphub/ds-exec/c53aab4ba91645b30b0644972ef016b5ee606ca8/src/exec.sol";
 import "https://raw.githubusercontent.com/dapphub/ds-stop/master/src/stop.sol";
-import "https://raw.githubusercontent.com/dapphub/ds-math/master/src/math.sol"
+import "https://raw.githubusercontent.com/dapphub/ds-math/master/src/math.sol";
 import "https://raw.githubusercontent.com/dapphub/ds-token/master/src/token.sol";
 
 contract LOLSale is DSAuth, DSExec, DSMath {
