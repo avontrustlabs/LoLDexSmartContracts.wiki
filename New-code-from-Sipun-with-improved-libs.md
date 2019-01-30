@@ -2,13 +2,14 @@
 // LOLDex Crowdsale follows the EOS Crowdsale model.
 //https://etherscan.io/address/0xd0a6e6c54dbc68db5db3a091b171a77407ff7ccf
 
-pragma solidity ^0.4.11;
+pragma solidity ^0.4.24;
 
 import "https://raw.githubusercontent.com/dapphub/ds-auth/f783169408c278f85e26d77ba7b45823ed9503dd/src/auth.sol";
 import "https://raw.githubusercontent.com/dapphub/ds-exec/c53aab4ba91645b30b0644972ef016b5ee606ca8/src/exec.sol";
-import "https://raw.githubusercontent.com/dapphub/ds-stop/master/src/stop.sol";
-import "https://raw.githubusercontent.com/dapphub/ds-math/master/src/math.sol";
-import "https://raw.githubusercontent.com/dapphub/ds-token/master/src/token.sol";
+import "https://raw.githubusercontent.com/dapphub/ds-stop/6e2bda69cb3cbf25a475491d9bc22969adb05993/src/stop.sol";
+import "https://raw.githubusercontent.com/dapphub/ds-math/784079b72c4d782b022b3e893a7c5659aa35971a/src/math.sol";
+import "https://raw.githubusercontent.com/dapphub/ds-token/cee36a14685b3f93ffa0332853d3fcd943fe96a5/src/token.sol";
+
 
 contract LOLSale is DSAuth, DSExec, DSMath {
     DSToken  public  LOL;                  // The LOL token itself
@@ -181,4 +182,4 @@ contract LOLSale is DSAuth, DSExec, DSMath {
         LOL.stop();
         LogFreeze();
      }
-}}
+}
