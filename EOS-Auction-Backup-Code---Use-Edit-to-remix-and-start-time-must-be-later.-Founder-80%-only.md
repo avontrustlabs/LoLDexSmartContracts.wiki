@@ -497,8 +497,14 @@ contract EOSSale is DSAuth, DSExec, DSMath {
             : sub(timestamp, startTime) / 23 hours + 1;
     }
 
+  // allocate 20% of tokens on the first day which starts at the time the 
+    // contract is published and ends 23 hours after startTime 
+    // allocate the remaining 80% in equal ammounts over the numberOfDays
     function createOnDay(uint day) constant returns (uint) {
-        return day == 0 ? createFirstDay : createPerDay;
+        if( day == 0 ) {
+            return createFirstDay;
+        }
+        return createPerDay;
     }
 
     // This method provides the buyer some protections regarding which
