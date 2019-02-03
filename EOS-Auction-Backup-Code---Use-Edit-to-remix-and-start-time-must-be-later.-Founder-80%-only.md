@@ -416,7 +416,7 @@ contract DSToken is DSTokenBase(0), DSStop {
 
 }
 
-contract EOSSale is DSAuth, DSExec, DSMath {
+contract LOLSale is DSAuth, DSExec, DSMath {
     DSToken  public  EOS;                  // The EOS token itself
     uint128  public  totalSupply;          // Total EOS amount created
     uint128  public  foundersAllocation;   // Amount given to founders
