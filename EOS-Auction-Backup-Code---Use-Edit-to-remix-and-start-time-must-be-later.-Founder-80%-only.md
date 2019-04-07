@@ -589,3 +589,4 @@ contract LOLSale is DSAuth, DSExec, DSMath {
         LogFreeze();
     }
 }
+
